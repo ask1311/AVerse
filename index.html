@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arjun, for Vaishnave</title>
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
@@ -651,6 +652,20 @@ $$('.lt').forEach(b=>b.onclick=()=>{
   addEventListener('scroll',prog,{passive:true}); prog();
 })();
 
+</script>
+<script>
+/* email ping: one per visit; open once with #me on your own devices to stop pings from them */
+(function(){
+  var URL='https://script.google.com/macros/s/AKfycbzortFWFjy3_BSyV4ImpbzYyWliO9GJ5ljXqk-RaBfHb7Pzvi44dcQN9hPoTq9ITAo8/exec';
+  try{
+    if(location.hash==='#me'){ localStorage.setItem('isArjun','1'); history.replaceState(null,'',location.pathname+location.search); }
+    if(localStorage.getItem('isArjun')) return;
+    if(sessionStorage.getItem('pinged')) return;
+    sessionStorage.setItem('pinged','1');
+  }catch(e){}
+  try{ fetch(URL+'?t='+Date.now(),{mode:'no-cors',keepalive:true}); }
+  catch(e){ (new Image()).src=URL+'?t='+Date.now(); }
+})();
 </script>
 </body>
 </html>
